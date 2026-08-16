@@ -1,0 +1,12 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "ode",
+  "label": "y'' = -y from t=0 to t=6.283185307179586",
+  "system": "harmonic",
+  "initial": [
+    1,
+    0
+  ],
+  "t0": 0,
+  "t1": 6.283185307179586
+}

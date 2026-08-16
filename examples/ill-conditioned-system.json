@@ -1,0 +1,19 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "linear-system",
+  "label": "nearly singular system",
+  "matrix": [
+    [
+      1,
+      2
+    ],
+    [
+      1.0000001,
+      2.0000001
+    ]
+  ],
+  "rhs": [
+    3,
+    3.0000002
+  ]
+}

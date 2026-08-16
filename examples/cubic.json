@@ -1,0 +1,11 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "polynomial",
+  "label": "x^3 - 7x + 6 with roots 1, 2 and -3",
+  "coefficients": [
+    6,
+    -7,
+    0,
+    1
+  ]
+}

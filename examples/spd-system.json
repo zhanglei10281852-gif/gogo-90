@@ -1,0 +1,37 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "linear-system",
+  "label": "symmetric positive definite tridiagonal system",
+  "matrix": [
+    [
+      4,
+      -1,
+      0,
+      0
+    ],
+    [
+      -1,
+      4,
+      -1,
+      0
+    ],
+    [
+      0,
+      -1,
+      4,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1,
+      4
+    ]
+  ],
+  "rhs": [
+    15,
+    10,
+    10,
+    15
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "ode",
+  "label": "y' = A y with a rotation matrix",
+  "matrix": [
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      0
+    ]
+  ],
+  "initial": [
+    1,
+    0
+  ],
+  "t0": 0,
+  "t1": 3.141592653589793
+}

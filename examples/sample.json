@@ -1,0 +1,28 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "sample",
+  "label": "twenty one measurements of a laboratory standard",
+  "values": [
+    10.11,
+    9.94,
+    10.02,
+    10.27,
+    9.88,
+    10.05,
+    10.19,
+    9.97,
+    10.08,
+    9.91,
+    10.14,
+    10,
+    9.86,
+    10.23,
+    10.03,
+    9.96,
+    10.09,
+    10.17,
+    9.9,
+    10.06,
+    10.12
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "linear-system",
+  "label": "general non-symmetric system",
+  "matrix": [
+    [
+      2,
+      1,
+      -1
+    ],
+    [
+      -3,
+      -1,
+      2
+    ],
+    [
+      -2,
+      1,
+      2
+    ]
+  ],
+  "rhs": [
+    8,
+    -11,
+    -3
+  ]
+}

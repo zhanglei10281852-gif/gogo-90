@@ -1,0 +1,26 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "fit",
+  "label": "points near 2x^2 - 3x + 1 with a small perturbation",
+  "x": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "y": [
+    28.05,
+    14.96,
+    6.03,
+    0.98,
+    0.02,
+    2.97,
+    10.04,
+    20.95
+  ],
+  "degree": 2
+}

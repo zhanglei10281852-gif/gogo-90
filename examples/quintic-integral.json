@@ -1,0 +1,15 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "quadrature",
+  "label": "3x^5 - 2x^3 + x over [0, 2]",
+  "coefficients": [
+    0,
+    1,
+    0,
+    -2,
+    0,
+    3
+  ],
+  "low": 0,
+  "high": 2
+}

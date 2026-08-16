@@ -1,0 +1,8 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "quadrature",
+  "label": "a narrow peak at the origin over [-1, 1]",
+  "integrand": "peak",
+  "low": -1,
+  "high": 1
+}

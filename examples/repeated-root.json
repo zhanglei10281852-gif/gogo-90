@@ -1,0 +1,11 @@
+{
+  "schema_version": "numerion/v1",
+  "kind": "polynomial",
+  "label": "(x-2)^2 (x+1), a double root at 2",
+  "coefficients": [
+    4,
+    0,
+    -3,
+    1
+  ]
+}
