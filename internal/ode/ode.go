@@ -285,7 +285,7 @@ func cashKarp(field Field, t0, t1 float64, y0 []float64, options Options) (Resul
 			// The step is rejected: neither the time nor the state may move, and only
 			// the step size is reduced before the next attempt.
 			result.Rejected++
-			h = math.Max(options.MinStep, h*math.Max(0.2, 0.9*math.Pow(errorNorm, 0.25)))
+			h = math.Max(options.MinStep, h*math.Max(0.2, 0.9*math.Pow(1/errorNorm, 0.25)))
 			continue
 		}
 		copy(y, candidate)
